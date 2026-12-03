@@ -1,0 +1,12 @@
+@media screen and (max-width: 768px) {
+    .col-5 {
+        flex: 0 0 auto;
+        width: 66.666667%; 
+    }
+}
+
+.backgroundimg{
+   
+}
+
+

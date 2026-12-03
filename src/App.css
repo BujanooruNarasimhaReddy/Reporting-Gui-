@@ -1,0 +1,197 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+
+.form-check-input {
+  width: 10px !important;
+  height: 20px !important;
+  border: 1px solid #33333391 !important;
+  cursor: pointer;
+}
+
+.form-check-input:checked {
+  background-color: #007bff !important;
+  border-color: #007bff !important;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.group-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 200px;
+  margin-top: 120px;
+}
+
+.loading-popup {
+  background-color: #fff;
+  padding: 20px 30px;
+  border-radius: 10px;
+  margin-left: 100px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.loading-popup span {
+  font-weight: 500;
+  color: #333;
+}
+
+.spinner-border {
+  width: 2rem;
+  height: 2rem;
+  color: #fe7235;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  transition: all 0.3s ease-in-out;
+  scroll-behavior: smooth;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@media screen and (min-width: 1440px) {
+
+  label,
+  select,
+  option {
+    font-weight: normal;
+  }
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rdrMonth {
+  width: 22.667em !important;
+}
+
+.centered-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.css-pdct74-MuiTablePagination-selectLabel {
+  margin-top: 14px;
+  margin-right: -14px;
+}
+
+.css-levciy-MuiTablePagination-displayedRows {
+  margin-top: 14px;
+}
+
+.dates {
+  width: 106% !important;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+@media screen and (min-width: 1440px) {
+  .form-input {}
+}
+
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-popup {
+  background-color: #fff;
+  padding: 20px 30px;
+  border-radius: 10px;
+  margin-left: 100px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.loading-popup span {
+  font-weight: 500;
+  color: #333;
+}
+
+.spinner-border {
+  width: 2rem;
+  height: 2rem;
+  color: #fe7235;
+}
+
+.rounded {
+  border-radius: var(--bs-border-radius) !important;
+  margin-left: -150px;
+  /* margin-top: -100px; */
+}
+
+ 
+.form-check-input {
+  width: 21px !important;
+  height: 20px !important;
+  border: 1px solid #33333391
+}

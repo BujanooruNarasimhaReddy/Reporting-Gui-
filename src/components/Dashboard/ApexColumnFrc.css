@@ -1,0 +1,149 @@
+/* FrcChart.css */
+.frc-chart-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+  margin: 24px auto;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.frc-chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.frc-chart-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.frc-date-range-selector {
+  display: flex;
+  gap: 12px;
+  background: #f8f9fa;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.frc-range-btn {
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.frc-range-btn:hover {
+  background: #e9ecef;
+  color: #333;
+}
+
+.frc-range-btn.active {
+  background: #007bff;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0, 123, 255, 0.2);
+}
+
+.frc-chart-subtitle {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.frc-chart-subtitle p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.frc-chart-wrapper {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.frc-loading-container {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.frc-spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #007bff;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+.frc-no-data-container {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.frc-no-data-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.frc-no-data-container h4 {
+  margin: 0 0 8px 0;
+  color: #333;
+}
+
+.frc-no-data-container p {
+  margin: 0;
+  font-size: 14px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .frc-chart-container {
+    padding: 16px;
+    margin: 16px;
+  }
+
+  .frc-chart-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .frc-date-range-selector {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .frc-range-btn {
+    flex: 1;
+    text-align: center;
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+
+  .frc-chart-title {
+    font-size: 20px;
+  }
+}

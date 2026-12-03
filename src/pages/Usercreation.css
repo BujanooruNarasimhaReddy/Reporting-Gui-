@@ -1,0 +1,47 @@
+.m-5 {
+    margin: 2rem !important;
+}
+.w-100 {
+    width: 109% !important;
+}
+.popup {
+    position: fixed;
+    top: 41%;
+    left: 65%;
+    transform: translate(-50%, -50%);
+    background: rgb(252, 105, 42) !important; /* Semi-transparent background */
+    width: 400px; /* Adjust the width as needed */
+    padding: 2px;
+    border-radius: 5px;
+    text-align: center;
+  
+  
+   
+  }
+  .popup-content {
+    background: #fff; /* White background for the content */
+    padding:10px;
+    border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  
+  }
+  .popup-content button {
+    padding: 2px;
+    width: 100px;
+    background-color: #fc692a;
+     
+  }
+  /* Add any additional styles as needed */
+  
+  
+  .popup-content1 {
+    background: #fff; /* White background for the content */
+    padding:10px;
+    border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  
+  }

@@ -1,0 +1,6 @@
+{
+      "router_url": "https://reportsgui.pyrogroup.com/ctopup-reporting-api",
+    "db_url":"https://scmgui.pyrogroup.com/ctopup-routes-api/ctopup-api-db",
+   "Clickhouseurl" : "http://10.44.24.27:8080/reports/export"
+ 
+}

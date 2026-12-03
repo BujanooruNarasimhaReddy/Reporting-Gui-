@@ -1,0 +1,198 @@
+/* TransactionChart.css */
+.transaction-chart-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+  margin: 24px auto;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.chart-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 8px 0;
+}
+
+.chart-subtitle {
+  font-size: 14px;
+  color: #6B7280;
+  margin: 0;
+}
+
+.date-range-selector {
+  display: flex;
+  gap: 12px;
+  background: #f8f9fa;
+  padding: 6px;
+  border-radius: 8px;
+  flex-wrap: wrap;
+}
+
+.range-btn {
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.range-btn:hover {
+  background: #e9ecef;
+  color: #333;
+}
+
+.range-btn.active {
+  background: #3B82F6;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.2);
+}
+
+.chart-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.metric-card {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 16px;
+  border-left: 4px solid #3B82F6;
+}
+
+.metric-card.amount-card {
+  border-left-color: #10B981;
+}
+
+.metric-label {
+  display: block;
+  font-size: 14px;
+  color: #64748B;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.metric-value {
+  display: block;
+  font-size: 24px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.metric-change {
+  display: inline-block;
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background: #D1FAE5;
+  color: #065F46;
+  margin-top: 4px;
+}
+
+.chart-wrapper {
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.loading-container {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.spinner {
+  border: 4px solid #f1f5f9;
+  border-top: 4px solid #3B82F6;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+.no-data-container {
+  text-align: center;
+  padding: 60px 20px;
+  color: #64748B;
+}
+
+.no-data-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  opacity: 0.3;
+}
+
+.no-data-container h4 {
+  margin: 0 0 8px 0;
+  color: #475569;
+  font-size: 18px;
+}
+
+.no-data-container p {
+  margin: 0;
+  font-size: 14px;
+  color: #64748B;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .transaction-chart-container {
+    padding: 16px;
+    margin: 16px;
+  }
+
+  .chart-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .date-range-selector {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .range-btn {
+    flex: 1;
+    text-align: center;
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+
+  .chart-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-title {
+    font-size: 20px;
+  }
+}
+
+/* Common animation */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
